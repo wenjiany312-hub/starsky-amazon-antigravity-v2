@@ -1,0 +1,11 @@
+{
+  "bytes": 6066,
+  "file": "grants.zip",
+  "generated_at": "2026-12-06T06:44:58.280739+00:00",
+  "key_id": "5b5afcd724e5a5ba688f8472e4b09dc3",
+  "payload_sha256": "59cea695bef568d62c745bf7a8acd00fc459dfb202bfda98a2243a50bda85366",
+  "product": "starsky-antigravity-v2",
+  "schema": 1,
+  "sha256": "792c6a636113890715ffce05ec6f492fcf3161800b2498279f9c229b97ee3252",
+  "version": "3.1.56"
+}
