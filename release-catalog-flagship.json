@@ -2,24 +2,24 @@
   "schema": 1,
   "product": "starsky-antigravity-v2",
   "tier": "flagship",
-  "latest_preview": "3.1.55",
-  "stable_release": "3.1.54",
-  "version": "3.1.55",
-  "plugin_version": "3.1.55+antigravity-flagship.20261203.1",
-  "engine_version": "0.2.0-alpha.45",
-  "updated": "2026-12-03",
-  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases/tag/v3.1.55-antigravity-flagship",
+  "latest_preview": "3.1.56",
+  "stable_release": "3.1.55",
+  "version": "3.1.56",
+  "plugin_version": "3.1.56+antigravity-flagship.20261206.1",
+  "engine_version": "0.2.0-alpha.46",
+  "updated": "2026-12-06",
+  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases/tag/v3.1.56-antigravity-flagship",
   "platforms": {
     "windows": {
-      "file": "Starsky-Antigravity-Flagship-3.1.55-windows.zip",
-      "sha256": "80facab9e0d9828d80dd39d6b6a2c15e3ed4daaff55eab5a7521d355db6667f5",
-      "bytes": 14208571
+      "file": "Starsky-Antigravity-Flagship-3.1.56-windows.zip",
+      "sha256": "545513ac6aa4196dc4ddd3a6117e81d1487df56e7cf51303b43da0ada8fa6a9b",
+      "bytes": 14714472
     },
     "macos": {
-      "file": "Starsky-Antigravity-Flagship-3.1.55-macos.zip",
-      "sha256": "75535724ab8064770cc9fd886456e15adc0da2b82e291fe653cfe68dabfaceaa",
-      "bytes": 14205817
+      "file": "Starsky-Antigravity-Flagship-3.1.56-macos.zip",
+      "sha256": "2a878dba1b7b99327767e5df7e4a9d0604d4a2e4baf127b918e69081b1229458",
+      "bytes": 14711714
     }
   },
-  "release_tag": "v3.1.55-antigravity-flagship"
+  "release_tag": "v3.1.56-antigravity-flagship"
 }
