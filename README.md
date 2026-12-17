@@ -109,12 +109,12 @@ Antigravity 旗舰发行 **3.1.58**，插件 **3.1.58+antigravity-flagship.20261
 
 ### 运营版（S1–S5 全流程）
 
-Antigravity 运营发行 **3.0.51**，插件 **3.0.51+antigravity-desktop.20261116.2**（40 个 Skill + 3 大知识库，完整覆盖 S1–S5）。
+Antigravity 运营发行 **3.2.1**，插件 **3.2.1+antigravity-desktop.20261216.1**（42 个 Skill + 3 大知识库，完整覆盖 S1–S5）。
 
 | 平台 | 安装包 | 首次入口 |
 | --- | --- | --- |
-| Windows | [Windows 安装包](https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases/download/v3.0.51/Starsky-Antigravity-3.0.51-windows.zip) | 完整解压，打开 `00-先读我_起步指引卡.html`，运行 `申请授权.bat` |
-| macOS | [Mac 安装包](https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases/download/v3.0.51/Starsky-Antigravity-3.0.51-macos.zip) | 完整解压，打开 `00-先读我_起步指引卡.html`，运行 `申请授权.command` |
+| Windows | [Windows 安装包](https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases/download/v3.2.1/Starsky-Antigravity-3.2.1-windows.zip) | 完整解压，打开 `00-先读我_起步指引卡.html`，运行 `申请授权.bat` |
+| macOS | [Mac 安装包](https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases/download/v3.2.1/Starsky-Antigravity-3.2.1-macos.zip) | 完整解压，打开 `00-先读我_起步指引卡.html`，运行 `申请授权.command` |
 
 [全部发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases) · [安装与授权](docs/安装与授权.md) · [年度更新与续期](docs/会员更新说明.md) · [问题反馈](docs/问题反馈.md)
 
@@ -172,7 +172,7 @@ Antigravity 运营发行 **3.0.51**，插件 **3.0.51+antigravity-desktop.202611
 
 ## 产品演进
 
-星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.51 / 旗舰版 3.1.41 – 3.1.58。完整实操指引可在 `ima` 共享知识库查阅。
+星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.51 – 3.2.1 / 旗舰版 3.1.41 – 3.1.58。完整实操指引可在 `ima` 共享知识库查阅。
 
 <details>
 <summary><b>阶段一 · 搭起选品到上架的主链路</b>（2026-10-14 至 10-18）</summary>
