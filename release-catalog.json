@@ -2,22 +2,22 @@
   "schema": 1,
   "product": "starsky-antigravity-v2",
   "tier": "basic",
-  "latest_preview": "3.2.1",
-  "stable_release": "3.2.1",
-  "version": "3.2.1",
-  "plugin_version": "3.2.1+antigravity-desktop.20261216.1",
-  "updated": "2026-12-16",
-  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases/tag/v3.2.1",
+  "latest_preview": "3.2.2",
+  "stable_release": "3.2.2",
+  "version": "3.2.2",
+  "plugin_version": "3.2.2+antigravity-desktop.20261218.1",
+  "updated": "2026-12-18",
+  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-antigravity-v2/releases/tag/v3.2.2",
   "platforms": {
     "windows": {
-      "file": "Starsky-Antigravity-3.2.1-windows.zip",
-      "sha256": "a64bedc938dcf393a6214151da84397297a0b508fba238a661b210d96abd7b80",
-      "bytes": 7246275
+      "file": "Starsky-Antigravity-3.2.2-windows.zip",
+      "sha256": "8e617a9a6275219505c6c69232492ba87d145f88af711f6a6c9f3c6b6c07ec33",
+      "bytes": 7246579
     },
     "macos": {
-      "file": "Starsky-Antigravity-3.2.1-macos.zip",
-      "sha256": "b720d5a81909a1c41d24551aad00aceb7f97fcd158ca98fbf56711235ee13971",
-      "bytes": 7243523
+      "file": "Starsky-Antigravity-3.2.2-macos.zip",
+      "sha256": "02bd9408764896b564c1e5caa3499139230ff0489874c0565029f3ea060405c8",
+      "bytes": 7243819
     }
   }
 }
