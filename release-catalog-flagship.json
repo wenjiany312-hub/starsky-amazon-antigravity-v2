@@ -11,13 +11,13 @@
   "platforms": {
     "windows": {
       "file": "Starsky-Antigravity-Flagship-3.2.5-windows.zip",
-      "sha256": "143c0e5efd76cde893ac34445e4195ee7739297dfe82c135943d45bdc23a6ba7",
-      "bytes": 16530318
+      "sha256": "e3026b43b2e4d9aa92a8a4075f15caa847bf1a54a1c7e4c90942c9880f8cc7d2",
+      "bytes": 16663576
     },
     "macos": {
       "file": "Starsky-Antigravity-Flagship-3.2.5-macos.zip",
-      "sha256": "b3656f8a80bba63c05b3bbbff1f02279acbd4baa755badbeed2aa3d4c70b2097",
-      "bytes": 16527564
+      "sha256": "671f40120e293ce97ce4474b3ac296eb0275a5252b25ab8be763433a8d4952f5",
+      "bytes": 16660820
     }
   },
   "engine_version": "0.2.0-alpha.59",

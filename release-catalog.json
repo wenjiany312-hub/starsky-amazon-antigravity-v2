@@ -11,13 +11,13 @@
   "platforms": {
     "windows": {
       "file": "Starsky-Antigravity-3.2.5-windows.zip",
-      "sha256": "455ff901cead432c322216d310a98c8d16717f8f6d5b8f602276de20eca985c1",
-      "bytes": 7275128
+      "sha256": "0627bf53b2ac6e9999b80d8137c1d75b85bd0130a78336626a1fc90ccc7f9cb5",
+      "bytes": 7297058
     },
     "macos": {
       "file": "Starsky-Antigravity-3.2.5-macos.zip",
-      "sha256": "450e6f2f8026dd84732dc86bf0f0e033f2a7f03dede47b6dbd5e8a65ebd77582",
-      "bytes": 7272376
+      "sha256": "eb06a31a18f36964497b925240ef9505752b8ab93084103bd85f57e34925681b",
+      "bytes": 7294301
     }
   }
 }
