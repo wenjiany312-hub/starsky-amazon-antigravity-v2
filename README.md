@@ -86,7 +86,7 @@
 
 ### 旗舰版 · 星空 AI 智能运营调控终端 + S7 备货物流
 
-Antigravity 旗舰发行 **3.2.7**，插件 **3.2.7+antigravity-flagship.20261229.2**，内含 **0.2.0-alpha.61** 引擎（**47 个 Skill** 含 S7 备货物流 + 3 大知识库）。
+Antigravity 旗舰发行 **3.2.7**，插件 **3.2.7+antigravity-flagship.20261230.1**，内含 **0.2.0-alpha.61** 引擎（**47 个 Skill** 含 S7 备货物流 + 3 大知识库）。
 
 | 平台 | 安装包 |
 | --- | --- |
@@ -109,7 +109,7 @@ Antigravity 旗舰发行 **3.2.7**，插件 **3.2.7+antigravity-flagship.2026122
 
 ### 运营版（S1–S5 全流程）
 
-Antigravity 运营发行 **3.2.7**，插件 **3.2.7+antigravity-desktop.20261229.2**（42 个 Skill + 3 大知识库，完整覆盖 S1–S5）。
+Antigravity 运营发行 **3.2.7**，插件 **3.2.7+antigravity-desktop.20261230.1**（42 个 Skill + 3 大知识库，完整覆盖 S1–S5）。
 
 | 平台 | 安装包 | 首次入口 |
 | --- | --- | --- |
